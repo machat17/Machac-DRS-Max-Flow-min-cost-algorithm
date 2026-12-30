@@ -1,0 +1,21 @@
+
+A B
+I~18 J
+
+A C 2 10
+A D 3 7
+B C 1 5
+B E 4 8
+C D 2 6
+C F 5 9
+D E 1 4
+D G 3 12
+E F 2 3
+E H 6 7
+F G 1 5
+F H 4 6
+G H 2 8
+G I 3 11
+H I 1 9
+H J 5 10
+I J 2 6

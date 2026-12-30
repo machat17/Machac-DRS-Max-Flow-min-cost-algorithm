@@ -1,0 +1,13 @@
+Weighted directed graph with flow capacity. Source nodes, sink nodes, edges[from node, to node, weight(must be int), capacity(must be int)], add '~' behind node name (only in source/sink list) to define capacity of the node(f~2 == node f with capacity 2). Add second '~' character to define weight of the node (consuming/generating per unit).
+a b~2
+f e~2~2
+
+a b 2 5
+a c 1 7
+b d 4 8
+c b 3 8
+c d 3 4
+c e 2 2
+d f 2 3
+d e 2 7
+e f 1 8
