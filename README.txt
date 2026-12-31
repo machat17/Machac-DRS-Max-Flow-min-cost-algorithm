@@ -11,7 +11,7 @@ Input file format:
 unused line -> can be used for description of the file
 list of source nodes names, splitted by " ", capacity and weight writen with "~" to node name
 list of drain nodes names, splitted by " ", capacity and weight writen with "~" to node name
-empty line
+unused line
 list of edges (1 edge per line)-> format: 4 parameters splitted by " "
 "start node" "end node" "weight(must be int)" "capacity(must be int)"
 
@@ -44,3 +44,19 @@ Task is simplified to simple 1 source 1 drain task by adding supersource and sup
 Optimize using networkx.max_flow_min_cost() -> combination of Highest-label preflow-push (HLPP) and Network simplex algorithm
 remove supersource and superdrain nodes.
 Plot and save solution
+
+
+
+
+SOURCES:
+HLPP algorithm description: https://www.youtube.com/watch?v=LjNzXyjMu5w
+R. Barr, F. Glover, D. Klingman. Enhancement of spanning tree labeling procedures for network optimization. INFOR 17(1):16--34. 1979.
+Z. Kiraly, P. Kovacs. Efficient implementation of minimum-cost flow algorithms. Acta Universitatis Sapientiae, Informatica 4(1):67--118. 2012.
+Ford, L. R., & Fulkerson, D. R. (1956). Maximal flow through a network. Canadian Journal of Mathematics, 8, 399-404.
+Dijkstra, E. W. (1959). A note on two problems in connexion with graphs. Numerische Mathematik, 1(1), 269-271. 
+Wang, L., et al. (2023). Resilient Supply Chain Network Design via Stochastic Max-Flow Optimization. Transportation Research Part E: Logistics and Transportation Review, 170, 103014. 
+R. Cerulli, M. Gentili, A. Iossa, Efficient preflow push algorithms, Computers & Operations Research, Volume 35, Issue 8, 2008
+Tunçel, L. On the complexity of preflow-push algorithms for maximum-flow problems. Algorithmica 11, 353–359 (1994). https://doi.org/10.1007/BF01187018
+Cunningham, W.H. A network simplex method. Mathematical Programming 11, 105–116 (1976). https://doi.org/10.1007/BF01580379
+Orlin, J.B. A polynomial time primal network simplex algorithm for minimum cost flows. Mathematical Programming 78, 109–129 (1997). https://doi.org/10.1007/BF02614365
+
